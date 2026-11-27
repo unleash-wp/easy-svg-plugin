@@ -1,0 +1,14 @@
+{
+    "name": "unleash-wp/easy-svg",
+    "description": "Easy SVG for WordPress",
+    "license": "GPL-3.0-or-later",
+    "authors": [
+        {
+            "name": "UnleashWP",
+            "homepage": "https://www.unleash-wp.com"
+        }
+    ],
+    "require": {
+        "enshrined/svg-sanitize": "^1.0"
+    }
+}
